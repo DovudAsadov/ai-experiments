@@ -1,0 +1,104 @@
+{
+  "variant": "compile_maxautotune_step16_g2",
+  "args": {
+    "model": "k2-fsa/OmniVoice",
+    "variant": "compile_maxautotune_step16_g2",
+    "mode": "clone",
+    "batch_sizes": "1,8,16,24",
+    "runs": 4,
+    "warmup": 2,
+    "duration": 10.0,
+    "dtype": "fp16",
+    "num_step": 16,
+    "guidance_scale": 2.0,
+    "t_shift": 0.1,
+    "position_temperature": 5.0,
+    "class_temperature": 0.0,
+    "postprocess": true,
+    "attn": null,
+    "compile": "max-autotune",
+    "compile_dynamic": false,
+    "seed": 0
+  },
+  "env": {
+    "torch": "2.8.0+cu128",
+    "gpu": "NVIDIA L4",
+    "cap": [
+      8,
+      9
+    ],
+    "omnivoice_commit": "9948396"
+  },
+  "rows": [
+    {
+      "batch": 1,
+      "e2e_p50_s": 0.4045,
+      "e2e_p95_s": 0.4056,
+      "rtf_p50": 0.0404,
+      "rtf_p95": 0.0406,
+      "throughput_audio_s_per_s": 24.72,
+      "decode_loop_s_p50": 0.3429,
+      "codec_post_s_p50": 0.0568,
+      "preprocess_s_p50": 0.0002,
+      "peak_vram_gb": 4.368,
+      "produced_s_p50": 0.0,
+      "gpu_util_mean": 10.3,
+      "gpu_util_max": 100,
+      "sm_clock_mean": 2011.9
+    },
+    {
+      "batch": 8,
+      "e2e_p50_s": 3.7601,
+      "e2e_p95_s": 3.7784,
+      "rtf_p50": 0.376,
+      "rtf_p95": 0.3778,
+      "throughput_audio_s_per_s": 21.28,
+      "decode_loop_s_p50": 3.328,
+      "codec_post_s_p50": 0.4271,
+      "preprocess_s_p50": 0.0004,
+      "peak_vram_gb": 3.221,
+      "produced_s_p50": 2.91,
+      "gpu_util_mean": 30.7,
+      "gpu_util_max": 100,
+      "sm_clock_mean": 1817.8
+    },
+    {
+      "batch": 16,
+      "e2e_p50_s": 7.7165,
+      "e2e_p95_s": 7.7402,
+      "rtf_p50": 0.7716,
+      "rtf_p95": 0.774,
+      "throughput_audio_s_per_s": 20.73,
+      "decode_loop_s_p50": 6.862,
+      "codec_post_s_p50": 0.849,
+      "preprocess_s_p50": 0.0006,
+      "peak_vram_gb": 4.407,
+      "produced_s_p50": 6.17,
+      "gpu_util_mean": 36.7,
+      "gpu_util_max": 100,
+      "sm_clock_mean": 1728.6
+    },
+    {
+      "batch": 24,
+      "e2e_p50_s": 11.7603,
+      "e2e_p95_s": 11.8225,
+      "rtf_p50": 1.176,
+      "rtf_p95": 1.1822,
+      "throughput_audio_s_per_s": 20.41,
+      "decode_loop_s_p50": 10.4827,
+      "codec_post_s_p50": 1.271,
+      "preprocess_s_p50": 0.0008,
+      "peak_vram_gb": 3.592,
+      "produced_s_p50": 12.84,
+      "gpu_util_mean": 94.8,
+      "gpu_util_max": 100,
+      "sm_clock_mean": 1138.8
+    }
+  ],
+  "slo": {
+    "max_concurrency_rtf_p95<=1.0": 16,
+    "max_concurrency_rtf_p95<=0.5": 8,
+    "max_concurrency_rtf_p95<=0.2": 1
+  },
+  "complete": true
+}

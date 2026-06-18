@@ -1,0 +1,128 @@
+{
+  "variant": "gstep_s12",
+  "config": {
+    "num_step": 12,
+    "guidance_scale": 2.0,
+    "dtype": "fp16",
+    "compile": "none"
+  },
+  "utmos_mean": 4.3885,
+  "utmos_per": [
+    4.235,
+    4.42,
+    4.415,
+    4.395,
+    4.279,
+    4.447,
+    4.429,
+    4.44,
+    4.36,
+    4.45,
+    4.458,
+    4.396,
+    4.326,
+    4.425,
+    4.397,
+    4.345
+  ],
+  "wer_mean": 0.4167,
+  "wer_per": [
+    {
+      "id": "clip_00",
+      "wer": 0.0,
+      "ref": "hello this is a test of zero shot voice cloning",
+      "hyp": "hello this is a test of zero shot voice cloning"
+    },
+    {
+      "id": "clip_01",
+      "wer": 0.0,
+      "ref": "the quick brown fox jumps over the lazy dog near the riverbank",
+      "hyp": "the quick brown fox jumps over the lazy dog near the riverbank"
+    },
+    {
+      "id": "clip_02",
+      "wer": 0.0,
+      "ref": "could you please tell me how to get to the central train station from here",
+      "hyp": "could you please tell me how to get to the central train station from here"
+    },
+    {
+      "id": "clip_03",
+      "wer": 0.0,
+      "ref": "artificial intelligence is transforming the way we build and deploy software",
+      "hyp": "artificial intelligence is transforming the way we build and deploy software"
+    },
+    {
+      "id": "clip_04",
+      "wer": 0.0,
+      "ref": "she sells seashells by the seashore and the shells she sells are surely seashells",
+      "hyp": "she sells seashells by the seashore and the shells she sells are surely seashells"
+    },
+    {
+      "id": "clip_05",
+      "wer": 0.0,
+      "ref": "in the beginning the universe was created this has made a lot of people very angry",
+      "hyp": "in the beginning the universe was created this has made a lot of people very angry"
+    },
+    {
+      "id": "clip_06",
+      "wer": 0.0,
+      "ref": "our quarterly results exceeded expectations driven by strong demand across every region",
+      "hyp": "our quarterly results exceeded expectations driven by strong demand across every region"
+    },
+    {
+      "id": "clip_07",
+      "wer": 0.0,
+      "ref": "please remember to bring your umbrella tomorrow because heavy rain is expected all day",
+      "hyp": "please remember to bring your umbrella tomorrow because heavy rain is expected all day"
+    },
+    {
+      "id": "clip_08",
+      "wer": 0.0,
+      "ref": "the committee reviewed the proposal carefully and decided to approve it without changes",
+      "hyp": "the committee reviewed the proposal carefully and decided to approve it without changes"
+    },
+    {
+      "id": "clip_09",
+      "wer": 0.0,
+      "ref": "learning a new language opens doors to different cultures ideas and ways of thinking",
+      "hyp": "learning a new language opens doors to different cultures ideas and ways of thinking"
+    },
+    {
+      "id": "clip_10",
+      "wer": 0.0,
+      "ref": "after a long and tiring journey across the mountains they finally reached the quiet village at dusk",
+      "hyp": "after a long and tiring journey across the mountains they finally reached the quiet village at dusk"
+    },
+    {
+      "id": "clip_11",
+      "wer": 0.0,
+      "ref": "thank you for calling customer support your call is important to us so please stay on the line",
+      "hyp": "thank you for calling customer support your call is important to us so please stay on the line"
+    },
+    {
+      "id": "clip_12",
+      "wer": 6.666666666666667,
+      "ref": "the spacecraft slowly approached the docking port as engineers monitored every signal from the ground",
+      "hyp": "the sssss spacecraft slowly approached the docking port as engineers monitored every signal from the ground"
+    },
+    {
+      "id": "clip_13",
+      "wer": 0.0,
+      "ref": "on a cold winter morning the streets were silent except for the soft sound of falling snow",
+      "hyp": "on a cold winter morning the streets were silent except for the soft sound of falling snow"
+    },
+    {
+      "id": "clip_14",
+      "wer": 0.0,
+      "ref": "reading widely and writing often are two of the most reliable ways to sharpen one's thinking",
+      "hyp": "reading widely and writing often are two of the most reliable ways to sharpen one's thinking"
+    },
+    {
+      "id": "clip_15",
+      "wer": 0.0,
+      "ref": "we are pleased to announce that the new library wing will open to the public early next month",
+      "hyp": "we are pleased to announce that the new library wing will open to the public early next month"
+    }
+  ],
+  "n": 16
+}

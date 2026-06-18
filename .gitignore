@@ -8,3 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Cloned upstream model repo (has its own git; pulled via scripts) + downloaded weights
+OmniVoice/
+.hf-cache/
+
+# Heavy / regenerable artifacts (keep the small evidence JSONs, drop traces + audio + clips)
+bench/results/profiles/
+bench/results/streaming/
+bench/results/audio/
+bench/quality/*/
